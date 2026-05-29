@@ -1,0 +1,194 @@
+.contenedor {
+  max-width: 1400px;
+  margin: 30px auto;
+  padding: 0 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+mat-card {
+  border-radius: 16px;
+}
+
+.card-formulario {
+  margin-bottom: 24px;
+}
+
+.formulario {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.campo-descripcion {
+  grid-column: span 1;
+}
+
+.formulario button {
+  height: 56px;
+  border-radius: 12px;
+  font-weight: 600;
+  align-self: start;
+}
+
+.tabla-tareas {
+  width: 100%;
+}
+
+.mat-mdc-header-row {
+  background-color: #2563eb;
+}
+
+.mat-mdc-header-cell {
+  color: white !important;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.mat-mdc-cell {
+  vertical-align: middle;
+}
+
+.mat-mdc-row:hover {
+  background-color: #f8fafc;
+}
+
+.mat-column-id {
+  width: 110px;
+}
+
+.mat-column-fecha {
+  width: 140px;
+}
+
+.mat-column-prioridad {
+  width: 140px;
+}
+
+.mat-column-estado {
+  width: 160px;
+}
+
+.mat-column-acciones {
+  width: 240px;
+}
+
+.acciones {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+.acciones button {
+  min-width: 105px;
+  height: 38px;
+  padding: 0 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: none;
+  white-space: nowrap;
+}
+
+.btn-estado {
+  background-color: #2563eb !important;
+  color: white !important;
+}
+
+.btn-estado:hover {
+  background-color: #1d4ed8 !important;
+}
+
+.prioridad-alta,
+.prioridad-media,
+.prioridad-baja,
+.estado-pendiente,
+.estado-proceso,
+.estado-finalizada {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 88px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  border-left: 4px solid transparent;
+}
+
+.prioridad-alta {
+  color: #dc2626;
+  border-left-color: #dc2626;
+  background-color: #fef2f2;
+}
+
+.prioridad-media {
+  color: #d97706;
+  border-left-color: #d97706;
+  background-color: #fffbeb;
+}
+
+.prioridad-baja {
+  color: #059669;
+  border-left-color: #059669;
+  background-color: #ecfdf5;
+}
+
+.estado-pendiente {
+  color: #d97706;
+  border-left-color: #d97706;
+  background-color: #fffbeb;
+}
+
+.estado-proceso {
+  color: #2563eb;
+  border-left-color: #2563eb;
+  background-color: #eff6ff;
+}
+
+.estado-finalizada {
+  color: #059669;
+  border-left-color: #059669;
+  background-color: #ecfdf5;
+}
+
+.mensaje {
+  background-color: #fef3c7;
+  color: #92400e;
+  text-align: center;
+  font-weight: 600;
+}
+
+@media (max-width: 1200px) {
+  .formulario {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 850px) {
+  .formulario {
+    grid-template-columns: 1fr;
+  }
+
+  .acciones {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .acciones button {
+    width: 100%;
+  }
+
+  .mat-column-descripcion {
+    display: none;
+  }
+}
